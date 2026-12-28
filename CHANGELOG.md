@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/crbelaus/bun/compare/v2.0.1...v2.0.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* accept the longer certificate chain of github.com ([#58](https://github.com/crbelaus/bun/issues/58)) ([68f7d93](https://github.com/crbelaus/bun/commit/68f7d9302dd392476b30e8bc51ac09ca31b5a38e))
+
 ## [2.0.1](https://github.com/crbelaus/bun/compare/v2.0.0...v2.0.1) (2026-10-25)
 
 
